@@ -31,10 +31,11 @@ Deploy do Projeto: https://juicers-next.vercel.app/
 
 <h3 align="center"> Linguagens </h3> 
 <div align="center">
-  <img src="https://techstack-generator.vercel.app/java-icon.svg" width="87" alt="Java" />
-  <img src="https://github.com/user-attachments/assets/2504ef3d-dacc-481e-80a6-a96c29a5d459" width="100" alt="HTML 5" />
-  <img src="https://github.com/user-attachments/assets/fb984661-5eb7-4d08-b4a6-6c07e884a159" width="115" alt="CSS" />  
-  <img src="https://techstack-generator.vercel.app/js-icon.svg" width="110" alt="JS" />
+  <img src="https://skillicons.dev/icons?i=java" alt="Java"  width="80" />
+  <img src="https://github.com/user-attachments/assets/2504ef3d-dacc-481e-80a6-a96c29a5d459" width="80" alt="HTML 5" />
+  <img src="https://github.com/user-attachments/assets/fb984661-5eb7-4d08-b4a6-6c07e884a159" width="95" alt="CSS" />  
+  <img src="https://skillicons.dev/icons?i=javascript" alt="Javascript"  width="80" /> 
+  <img src="https://skillicons.dev/icons?i=python" alt="Python"  width="80" /> 
 </div>
 
 <h3 align="center"> Frameworks </h3> 
@@ -46,8 +47,10 @@ Deploy do Projeto: https://juicers-next.vercel.app/
 <h3 align="center"> Bancos de dados</h3> 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/d1681fdd-31da-49a5-8090-0fe40d6b4e03" alt="datamodeler" width="100" />
+  <img src="https://github.com/user-attachments/assets/4785db78-7357-492e-8af0-0237c72c7518" alt="Oracle SQL Developer" width="90" />
+
   <img src="https://skillicons.dev/icons?i=postgres" width="80" />  
-  <img src="https://github.com/user-attachments/assets/2922800a-ecb8-4a6c-a747-0efc2a397a76" width="85" alt="flyway" />
+  <img src="https://github.com/user-attachments/assets/2922800a-ecb8-4a6c-a747-0efc2a397a76" width="90" alt="flyway" />
 
 </div>
 
@@ -62,7 +65,7 @@ Deploy do Projeto: https://juicers-next.vercel.app/
 
 <h3 align="center"> IDEs </h3> 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=idea,vscode" width="175" />
+  <img src="https://skillicons.dev/icons?i=idea,vscode,pycharm" width="270" />
 </div>
 <br> 
 
@@ -100,33 +103,6 @@ Deploy do Projeto: https://juicers-next.vercel.app/
 </div>
 
 
- <!-- <!<p align="left">
-  <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com/?center=True&user=Jeffergs&theme=dark" alt="GitHub Streak"
-      width="48%" >
-  </a>
-
-
- <img src="https://github-readme-stats.vercel.app/api?username=Jeffergs&show_icons=true&theme=tokyonight&hide_border=true" width="47%" /> 
- 
- <!-- <img src="https://github-readme-stats.vercel.app/api/top-langs/?
-    </p>    
-    
-    <p>
-    username=Jeffergs&layout=compact&theme=tokyonight&hide_border=true" width="49%" /> 
-</p> -->
-
-
-<!--  <p align="center">
-  <img src="https://raw.githubusercontent.com/lowlighter/metrics@latest/metrics.plugin.languages.radar.svg" width="80%" />
-</p>
-
- ### 📊 Radar de Linguagens
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Jeffergs/Jeffergs/main/metrics.plugin.languages.radar.svg" width="80%" />
-</p>
--->
 <br> <br>
 
 ## 🌍 Conecte-se comigo
