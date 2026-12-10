@@ -44,7 +44,7 @@ Deploy do Projeto: https://juicers-next.vercel.app/
   <img src="https://skillicons.dev/icons?i=bootstrap,react,vite,spring" width="360" />
 </div>
 
-<h3 align="center"> Bancos de dados</h3> 
+<h3 align="center"> Banco de dados</h3> 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/d1681fdd-31da-49a5-8090-0fe40d6b4e03" alt="datamodeler" width="100" />
   <img src="https://github.com/user-attachments/assets/4785db78-7357-492e-8af0-0237c72c7518" alt="Oracle SQL Developer" width="90" />
