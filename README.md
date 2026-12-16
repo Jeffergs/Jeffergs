@@ -56,13 +56,13 @@
 
 <h3 align="center"> ⚙️ Ferramentas </h3> 
 <div align="center">  
-  <img src="https://skillicons.dev/icons?i=git,github,postman,docker,gradle,linux,figma" width="520" />
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=api,sonarqube" width="180" />   
+  <img src="https://skillicons.dev/icons?i=git,github,postman,docker,gradle,linux,figma" width="560" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=api,sonarqube" width="80" />   
 </div>
 
 <h3 align="center">  💻 IDEs </h3> 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=idea,vscode,pycharm" width="270" />
+  <img src="https://skillicons.dev/icons?i=idea,vscode,pycharm" width="320" />
 </div>
 <br> 
 
