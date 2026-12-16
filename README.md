@@ -25,20 +25,17 @@
 <h3 align="center"> 💻 Desenvolvimento Back-end </h3> 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=java,spring" alt="Java, Spring" width="180" />
-  <img src="https://github.com/user-attachments/assets/5fadcdea-6d0e-4311-8063-6aae31d511e8 width="80" alt="junit-5" />   
+  ![junit-5](../images/junit5.png)  
   <img src="https://github.com/user-attachments/assets/a6a44508-27cc-44f9-b324-7ef879497970" width="85" alt="mockito" />
   <img src="https://github.com/user-attachments/assets/eab52aae-b28f-47ca-a645-1b82d565dcb3" width="80" alt="Testcontainers" />
 </div>
 
 <h3 align="center"> 📊 Dados e Analytics </h3> 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python" alt="Python"  width="80" /> 
+  <img src="https://skillicons.dev/icons?i=python" alt="Python"  width="80" />
+  ![excel](../images/excel.png)   
+  ![geopandas](../images/Geopandas.png)  
 </div>
-
-Excel
-
-**Bibliotecas:** GeoPandas
-
 
 <h3 align="center"> 🌐 Desenvolvimento Front-end </h3>
   <div align="center">
