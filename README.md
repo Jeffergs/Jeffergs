@@ -42,7 +42,7 @@
     <img src="https://github.com/user-attachments/assets/2504ef3d-dacc-481e-80a6-a96c29a5d459" width="80" alt="HTML 5" />
     <img src="https://github.com/user-attachments/assets/fb984661-5eb7-4d08-b4a6-6c07e884a159" width="95" alt="CSS" />  
     <img src="https://skillicons.dev/icons?i=javascript" alt="Javascript"  width="80" /> 
-    <img src="https://skillicons.dev/icons?i=bootstrap,react,vite" width="360" />
+    <img src="https://skillicons.dev/icons?i=bootstrap,react,vite" width="320" />
   </div>
  
 
