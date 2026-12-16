@@ -70,6 +70,8 @@
   <img src="https://skillicons.dev/icons?i=git,github,postman,docker,gradle,linux,figma" width="640" alt="git, github, postman, docker, gradle, linux, figma" />
 </div>
 
+<br>
+
 <h3 align="center">  💻 IDEs </h3> 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=idea,vscode,pycharm" width="290" alt="intellij, vscode, pycharm" />
@@ -78,13 +80,13 @@
 
 <h2> <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif"  width = 45px> Projetos em destaque  </h2>
 
-- #### 🏦 [PolarisBank](https://github.com/Jeffergs/PolarisBank) -  Aplicação autoral em desenvolvimento que simula uma plataforma bancária digital, utilizando Java e Spring Boot.
+- #### 🏦 [PolarisBank](https://github.com/Jeffergs/PolarisBank) -  Aplicação autoral em desenvolvimento que simula uma plataforma bancária digital.
 
 - #### <img src="https://github.com/user-attachments/assets/41691827-67e9-4ebf-81b5-d2f4e032309c" width="15px" alt="juicers"/> [Juicers](https://github.com/Jeffergs/Juicers) - Redução de danos para usuários de esteroides anabolizantes
 
 - #### ⚡ [ElectraVia](https://github.com/Jeffergs/electravia) -  Análise, tratamento e estruturação de dados sobre estações de recarga de veículos elétricos no Brasil.
 
-- #### 🏥 [Controle de Pendências de Quimioterapia](https://github.com/Jeffergs/Controle-de-pendencias-de-quimiotepia) - Ferramenta de gestão e acompanhamento de prescrições pendentes, com automações utilizando Google Sheets e Google Apps Script.
+- #### 🏥 [Controle de Pendências de Quimioterapia](https://github.com/Jeffergs/Controle-de-pendencias-de-quimiotepia) - Registro, organização e acompanhamento de prescrições de quimioterapia pendentes.
 
 - #### 🛰️ [Kessler Shield](https://github.com/Jeffergs/kessler-shield) - Solução sustentável para capturar detritos espaciais com polímero expansível inteligente
 
@@ -105,10 +107,10 @@
       srcset="https://github-readme-stats.vercel.app/api?username=Jeffergs&theme=tokyonight&hide_border=true&show_icons=true"
     />
     <img
-      src="https://github-readme-stats.vercel.app/api?username=Jeffergs&theme=default&hide_border=true&show_icons=true"
-      height="200em"
-      alt="Estatísticas do GitHub"
-    />
+    src="https://github-readme-stats.vercel.app/api?username=Jeffergs&theme=tokyonight&hide_border=true&show_icons=true"
+    height="200em"
+    alt="Estatísticas do GitHub"
+  />
   </picture>
 </div>
 
