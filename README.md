@@ -25,7 +25,8 @@
 <h3 align="center"> 💻 Desenvolvimento Back-end </h3> 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=java,spring" alt="Java, Spring" width="180" />
-  ![junit-5](images/junit5.png)
+  <img src="./images/junit5.png" alt="JUnit 5" width="80" />
+  <img
   <img src="https://github.com/user-attachments/assets/a6a44508-27cc-44f9-b324-7ef879497970" width="85" alt="mockito" />
   <img src="https://github.com/user-attachments/assets/eab52aae-b28f-47ca-a645-1b82d565dcb3" width="80" alt="Testcontainers" />
 </div>
