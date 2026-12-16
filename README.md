@@ -84,6 +84,8 @@
 
 - #### ⚡ [ElectraVia](https://github.com/Jeffergs/electravia) -  Análise, tratamento e estruturação de dados sobre estações de recarga de veículos elétricos no Brasil.
 
+- #### 🏥 [Controle de Pendências de Quimioterapia](https://github.com/Jeffergs/Controle-de-pendencias-de-quimiotepia) - Ferramenta de gestão e acompanhamento de prescrições pendentes, com automações utilizando Google Sheets e Google Apps Script.
+
 - #### 🛰️ [Kessler Shield](https://github.com/Jeffergs/kessler-shield) - Solução sustentável para capturar detritos espaciais com polímero expansível inteligente
 
 - #### 🌟 [SkillsUp](https://github.com/Jeffergs/SkillsUp) - Plataforma colaborativa de aprendizagem
