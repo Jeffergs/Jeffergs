@@ -3,71 +3,79 @@
 
 <br>
 
-![Apresentação](https://readme-typing-svg.demolab.com/?lines=Olá!;Bem+vindo+ao+meu+perfil+do+GitHub.;&center=true&vCenter=true&size=45&width=1000&color=#36BCF7FF&font=Honk&size)
+![Apresentação](https://readme-typing-svg.demolab.com/?lines=Olá!;Bem+vindo+ao+meu+perfil+do+GitHub;Desenvolvimento+Back-end+e+Dados.;&center=true&vCenter=true&size=45&width=1000&color=#36BCF7FF&font=Honk&size)
 
 
 <h2> <img src="https://github.com/HalemoGPA/HalemoGPA/blob/main/images/Developer.gif" alt="developer gif"  height="28px"> Sobre mim </h2> 
 
-📍 **Localização:** São Paulo - SP  
-🎓 **Escolaridade:** Bacharelado em Engenharia de Software na FIAP. Expectativa de conclusão: Julho de 2029. <br>
-<img width="15"  alt="xp-frontend" src="https://github.com/user-attachments/assets/f3cd4458-20cb-4640-a440-59775b8d911d" />
- **Experiência front-end**: Projetos acadêmicos utilizando HTML, CSS, JavaScript, React e Bootstrap <br>
- <img width="15" alt="xp-backend" src="https://github.com/user-attachments/assets/4fc46378-e97b-4f7e-b63d-a5fd836aabd7" />
- **Experiência back-end**: Projeto [PolarisBank](https://github.com/Jeffergs/PolarisBank), uma aplicação autoral que simula uma plataforma bancária digital
+ 📍 **Localização:** São Paulo - SP  
+🎓 **Escolaridade:** Bacharelado em Engenharia de Software na FIAP. Expectativa de conclusão: Julho de 2029. 
+<br> <br>
+   <img width="15" alt="xp-frontend" src="https://github.com/user-attachments/assets/f3cd4458-20cb-4640-a440-59775b8d911d" /> **Experiência front-end:** Projetos acadêmicos utilizando HTML, CSS, JavaScript, React e Bootstrap. <br>
+ <img width="15" alt="xp-backend" src="https://github.com/user-attachments/assets/4fc46378-e97b-4f7e-b63d-a5fd836aabd7" /> **Experiência back-end:** Projeto [PolarisBank](https://github.com/Jeffergs/PolarisBank), uma aplicação autoral que simula uma plataforma bancária digital, desenvolvida com Java e Spring Boot. <br>
+ 📊 **Experiência em dados:** Projeto acadêmico [ElectraVia](https://github.com/Jeffergs/electravia), voltado à análise e estruturação de dados sobre a infraestrutura de recarga de veículos elétricos no Brasil. 
+<br> <br>
+ 🥈 **Vice-campeão do NEXT FIAP 2026** pela equipe HighFive Tech, com o projeto [Juicers](https://github.com/Jeffergs/Juicers), uma solução desenvolvida em equipe para monitoramento de saúde de pessoas que utilizam esteroides anabolizantes, com foco na redução de danos. <br>
+**Deploy do projeto:** https://juicers-next.vercel.app/
 
-🥈Vice-campeão do NEXT FIAP 2026 pela equipe HighFive Tech, com o projeto Juicers, uma solução desenvolvida em equipe para monitoramento de saúde voltada a pessoas que utilizam esteroides anabolizantes, com foco na redução de danos. <br>
-Deploy do Projeto: https://juicers-next.vercel.app/ 
 
 
 <h2> <img src = "https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width = 28px> Habilidades </h2>
 
-<h3 align="center"> Ferramentas </h3> 
-
-<div align="center">  
-  <img src="https://skillicons.dev/icons?i=git,figma,linux,postman,gradle,docker" width="520" />
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=api,sonarqube" width="180" />
-  
-</div>
-
-<h3 align="center"> Linguagens </h3> 
+<h3 align="center"> 💻 Desenvolvimento Back-end </h3> 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=java" alt="Java"  width="80" />
-  <img src="https://github.com/user-attachments/assets/2504ef3d-dacc-481e-80a6-a96c29a5d459" width="80" alt="HTML 5" />
-  <img src="https://github.com/user-attachments/assets/fb984661-5eb7-4d08-b4a6-6c07e884a159" width="95" alt="CSS" />  
-  <img src="https://skillicons.dev/icons?i=javascript" alt="Javascript"  width="80" /> 
-  <img src="https://skillicons.dev/icons?i=python" alt="Python"  width="80" /> 
-</div>
-
-<h3 align="center"> Frameworks </h3> 
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=bootstrap,react,vite,spring" width="360" />
-</div>
-
-<h3 align="center"> Banco de dados</h3> 
-<div align="center">
-  <img src="https://github.com/user-attachments/assets/d1681fdd-31da-49a5-8090-0fe40d6b4e03" alt="datamodeler" width="100" />
-  <img src="https://github.com/user-attachments/assets/4785db78-7357-492e-8af0-0237c72c7518" alt="Oracle SQL Developer" width="90" />
-
-  <img src="https://skillicons.dev/icons?i=postgres" width="80" />  
-  <img src="https://github.com/user-attachments/assets/2922800a-ecb8-4a6c-a747-0efc2a397a76" width="90" alt="flyway" />
-
-</div>
-
-<h3 align="center"> Testes</h3> 
-<div align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=junit" width="80" alt="junit-5" />  
+  <img src="https://skillicons.dev/icons?i=java,spring" alt="Java, Spring" width="180" />
+  <img src="https://github.com/user-attachments/assets/5fadcdea-6d0e-4311-8063-6aae31d511e8 width="80" alt="junit-5" />   
   <img src="https://github.com/user-attachments/assets/a6a44508-27cc-44f9-b324-7ef879497970" width="85" alt="mockito" />
   <img src="https://github.com/user-attachments/assets/eab52aae-b28f-47ca-a645-1b82d565dcb3" width="80" alt="Testcontainers" />
 </div>
 
-<!--[![My Skills](https://skillicons.dev/icons?i=js,html,css,wasm)](https://skillicons.dev)  -->
+<h3 align="center"> 📊 Dados e Analytics </h3> 
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python" alt="Python"  width="80" /> 
+</div>
 
-<h3 align="center"> IDEs </h3> 
+Excel
+
+**Bibliotecas:** GeoPandas
+
+
+<h3 align="center"> 🌐 Desenvolvimento Front-end </h3>
+  <div align="center">
+    <img src="https://github.com/user-attachments/assets/2504ef3d-dacc-481e-80a6-a96c29a5d459" width="80" alt="HTML 5" />
+    <img src="https://github.com/user-attachments/assets/fb984661-5eb7-4d08-b4a6-6c07e884a159" width="95" alt="CSS" />  
+    <img src="https://skillicons.dev/icons?i=javascript" alt="Javascript"  width="80" /> 
+    <img src="https://skillicons.dev/icons?i=bootstrap,react,vite" width="360" />
+  </div>
+<div align="center">
+ 
+
+### 
+<h3 align="center"> 🗄️ Banco de Dados e Modelagem </h3>
+  <div align="center">
+    <img src="https://github.com/user-attachments/assets/d1681fdd-31da-49a5-8090-0fe40d6b4e03" alt="datamodeler" width="100" />
+    <img src="https://github.com/user-attachments/assets/4785db78-7357-492e-8af0-0237c72c7518" alt="Oracle SQL Developer" width="90" />
+    <img src="https://skillicons.dev/icons?i=postgres" width="80" />  
+    <img src="https://github.com/user-attachments/assets/2922800a-ecb8-4a6c-a747-0efc2a397a76" width="90" alt="flyway" />
+  </div>
+
+<h3 align="center"> ⚙️ Ferramentas </h3> 
+<div align="center">  
+  <img src="https://skillicons.dev/icons?i=git,github,postman,docker,gradle,linux,figma" width="520" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=api,sonarqube" width="180" />   
+</div>
+
+<h3 align="center">  💻 IDEs </h3> 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=idea,vscode,pycharm" width="270" />
 </div>
 <br> 
+
+
+
+<!--[![My Skills](https://skillicons.dev/icons?i=js,html,css,wasm)](https://skillicons.dev)  -->
+
+
 
 <h2> <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif"  width = 45px> Projetos em destaque  </h2>
 
