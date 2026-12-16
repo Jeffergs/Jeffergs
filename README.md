@@ -33,11 +33,9 @@
 
 <h3 align="center"> 📊 Dados e Analytics </h3> 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python" alt="Python"  width="80" /
+  <img src="https://skillicons.dev/icons?i=python" alt="Python"  width="80" />
   <img src="./images/excel.png" alt="Excel" width="80" />
-  <img
   <img src="./images/Geopandas.png" alt="geopandas" width="80" />
-  <img
 </div>
 
 <h3 align="center"> 🌐 Desenvolvimento Front-end </h3>
